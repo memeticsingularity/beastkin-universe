@@ -46,8 +46,9 @@ structure
 .vscode/
 
 # 10 AGENTS.md
-# 项目指令文件纳入版本控制，随仓库共享（DSH 原生约定为 AGENTS.md，
-# CLAUDE.md 为兼容别名，两者都会被读入上下文）
+# 项目指令文件只认 AGENTS.md：纳入版本控制，随仓库共享（DSH 原生约定）。
+# 根目录原 CLAUDE.md 已于 2026-12-01 并入 AGENTS.md 后删除，不要再新建同名变体；
+# 「速查手册」类内容一律写进对应的 AGENTS.md。
 # 带 .local 后缀的本地覆盖不纳入版本控制
 AGENTS.local.md
 CLAUDE.local.md

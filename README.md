@@ -437,6 +437,18 @@ This project is licensed under the **Creative Commons Attribution-NonCommercial-
 
 ## 十二、更新记录 / Update History
 
+- **2026-12-01 v3.4**：项目指令文件收敛为 `AGENTS.md` 单一来源
+    - 根目录遗留的 `CLAUDE.md`（AI 协作速查手册 v1.2，长期未纳入版本控制）**内容并入 `AGENTS.md` 后删除**，
+      不再保留任何同名兼容变体（`.gitignore` 已加注说明）
+    - 根 `AGENTS.md` 新增：世界观索引（10 个世界）、**原作侧 / 改编侧归属表与铁律**、
+      **AI 剧情讨论记录规范**（追加不篡改 / 长文档 / 原文锚定 / 保留论证）、高频区域速查表
+    - `worlds/beastshield/AGENTS.md` 新增：**生理与称谓铁律**（生父 / 双性征 / 射尽则亡 / 下体要害）、
+      **新角色种族限制与体型铁律、登场公式**、角色档案必填内容、**【补完】标签禁令**、术语速查；
+      并把风格指南失效路径（`notes/guides/style-guide.md`）改指现存位置
+      `adaptation-works/chaptered-stories/bs-a-cs-12-mo-quan/.process/plans/guides/style-guide.md`
+    - 清理的失效内容：旧的世界观清单（仅列 3 个）、`worldstrider-infinity/.../character-archive`、
+      `ai-discuss/` 等与 [`docs/spec/14-work-structure.md`](docs/spec/14-work-structure.md) 冲突的路径
+
 - **2026-09-17 v3.3**：接入一致性校验工具，并把强制规范接入必经路径
     - 新增 `scripts/qa/`：7 个校验与索引维护脚本（格式 / 索引 / 链接 / 引用来源 / 档案计数 / 标点扫描 / 表格同步），
       只读为默认、写入需显式 `--write`、退出码可用于门禁
