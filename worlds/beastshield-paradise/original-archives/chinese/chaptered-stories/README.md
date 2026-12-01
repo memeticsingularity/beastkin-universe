@@ -23,7 +23,7 @@ Chaptered stories adopt a multi-chapter serialized structure, where each chapter
 
 | 编码 | 中文标题 | 英文标题 | 状态 | 标签 | 链接 |
 |------|---------|---------|------|------|------|
-| `bsp-o-cm-1` | 兽盾乐园·主线故事 | Beastshield Paradise · Main Story | 连载中 | 主线,治愈,救赎 | [目录](main/README.md) |
+| `bsp-o-cm-1` | 兽盾乐园·主线故事 | Beastshield Paradise · Main Story | 连载中 | 主线,治愈,救赎 | [目录](./main/bsp-o-cm-1-main-story-1/README.md) |
 
 ### 支线 / Side
 
@@ -34,10 +34,10 @@ Chaptered stories adopt a multi-chapter serialized structure, where each chapter
 | `bsp-o-cs-3` | 后巷的筹码：雷山 | Back Alley Bargain: Leishan | 已完成 | 支线,治愈,虎兽人 | [目录](side/bsp-o-cs-3-e-847-tiger/README.md) |
 | `bsp-o-cs-4` | 铁蹄的誓言：铁蹄 | Iron Hoof's Vow: Tieti | 已完成 | 支线,治愈,牛兽人 | [目录](side/bsp-o-cs-4-e-619-bull/README.md) |
 | `bsp-o-cs-5` | 冻土下的温柔：山敦 | Frozen Earth Beneath: Shandun | 已完成 | 支线,治愈,熊兽人 | [目录](side/bsp-o-cs-5-e-302-bear/README.md) |
-| `bsp-o-cs-6` | 暗影中的利刃与晨曦：锋牙 | Blade in Shadow and Morning Light: Fengya | 已完成 | 支线,治愈,黑虎 | [目录](side/bsp-o-cs-6-e-/README.md) |
+| `bsp-o-cs-6` | 暗影中的利刃与晨曦：锋牙 | Blade in Shadow and Morning Light: Fengya | 已完成 | 支线,治愈,黑虎 | [目录](./side/bsp-o-cs-6-e-fengya/README.md) |
 | `bsp-o-cs-7` | 炎魉：新兵基地的幽灵 | Yan & Liang: Ghosts of the Recruit Base | 已完成 | 支线,动作,赏金猎人 | [目录](side/bsp-o-cs-7-yanliang/README.md) |
-| `6-r-302` | R-302：灰狼狙击手 | R-302: Gray Wolf Sniper | 已完成 | 支线,治愈,狙击手 | [目录](side/6-r-302-wolve/README.md) |
-| `7-e-419` | E-419：笨重的珍宝 | E-419: The Cumbersome Treasure | 已完成 | 支线,治愈,熊兽人 | [目录](side/7-e-419-bear/README.md) |
+| `6-r-302` | R-302：灰狼狙击手 | R-302: Gray Wolf Sniper | 已完成 | 支线,治愈,狙击手 | [目录](./side/bsp-o-cs-8-r-302-wolve/README.md) |
+| `7-e-419` | E-419：笨重的珍宝 | E-419: The Cumbersome Treasure | 已完成 | 支线,治愈,熊兽人 | [目录](./side/bsp-o-cs-9-e-419-bear/README.md) |
 
 ---
 
@@ -47,7 +47,7 @@ Chaptered stories adopt a multi-chapter serialized structure, where each chapter
 
 | Code | Title | Status | Tags | Link |
 |------|-------|--------|------|------|
-| `bsp-o-cm-1` | Beastshield Paradise · Main Story | Ongoing | main,healing,redemption | [Directory](main/README.md) |
+| `bsp-o-cm-1` | Beastshield Paradise · Main Story | Ongoing | main,healing,redemption | [Directory](./main/bsp-o-cm-1-main-story-1/README.md) |
 
 ### Side
 
@@ -58,10 +58,10 @@ Chaptered stories adopt a multi-chapter serialized structure, where each chapter
 | `bsp-o-cs-3` | Back Alley Bargain: Leishan | Completed | side,healing,tiger | [Directory](side/bsp-o-cs-3-e-847-tiger/README.md) |
 | `bsp-o-cs-4` | Iron Hoof's Vow: Tieti | Completed | side,healing,bull | [Directory](side/bsp-o-cs-4-e-619-bull/README.md) |
 | `bsp-o-cs-5` | Frozen Earth Beneath: Shandun | Completed | side,healing,bear | [Directory](side/bsp-o-cs-5-e-302-bear/README.md) |
-| `bsp-o-cs-6` | Blade in Shadow and Morning Light: Fengya | Completed | side,healing,black-tiger | [Directory](side/bsp-o-cs-6-e-/README.md) |
+| `bsp-o-cs-6` | Blade in Shadow and Morning Light: Fengya | Completed | side,healing,black-tiger | [Directory](./side/bsp-o-cs-6-e-fengya/README.md) |
 | `bsp-o-cs-7` | Yan & Liang: Ghosts of the Recruit Base | Completed | side,action,bounty-hunter | [Directory](side/bsp-o-cs-7-yanliang/README.md) |
-| `6-r-302` | R-302: Gray Wolf Sniper | Completed | side,healing,sniper | [Directory](side/6-r-302-wolve/README.md) |
-| `7-e-419` | E-419: The Cumbersome Treasure | Completed | side,healing,bear | [Directory](side/7-e-419-bear/README.md) |
+| `6-r-302` | R-302: Gray Wolf Sniper | Completed | side,healing,sniper | [Directory](./side/bsp-o-cs-8-r-302-wolve/README.md) |
+| `7-e-419` | E-419: The Cumbersome Treasure | Completed | side,healing,bear | [Directory](./side/bsp-o-cs-9-e-419-bear/README.md) |
 
 ---
 

@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "bsp-o-cs-3-e-847-tiger"
+  title:
+    chinese: "Back Alley Bargain: Leishan"
+    english: "后巷的筹码：雷山"
+  format: "chaptered-story"
+  form_type: "cs"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "beastshield-paradise"

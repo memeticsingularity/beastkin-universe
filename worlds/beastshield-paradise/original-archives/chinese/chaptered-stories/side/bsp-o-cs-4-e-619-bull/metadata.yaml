@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "bsp-o-cs-4-e-619-bull"
+  title:
+    chinese: "铁蹄的誓言：铁蹄"
+    english: "Iron Hoof's Vow: Tieti"
+  format: "chaptered-story"
+  form_type: "cs"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "beastshield-paradise"

@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "eks-o-cm-1-long-live-the-empire"
+  title:
+    chinese: "帝国万岁"
+    english: "Long Live the Empire"
+  format: "chaptered-story"
+  form_type: "cm"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "empire-kik-soldiers"

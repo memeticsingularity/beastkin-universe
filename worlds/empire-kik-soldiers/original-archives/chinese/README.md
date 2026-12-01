@@ -25,7 +25,7 @@ Chinese original archives for *Long Live the Empire*. Chinese is the official fi
 
 | 编码 | 标题 | 状态 | 链接 |
 |------|------|------|------|
-| `eks-o-cm-1` | 帝国万岁 | 已完成 | [目录](chaptered-stories/main/README.md) |
+| `eks-o-cm-1` | 帝国万岁 | 已完成 | [目录](./chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md) |
 
 #### 支线 / Side
 
@@ -49,7 +49,7 @@ No short stories yet.
 
 | Code | Title | Status | Link |
 |------|-------|--------|------|
-| `eks-o-cm-1` | Long Live the Empire | Completed | [Directory](chaptered-stories/main/README.md) |
+| `eks-o-cm-1` | Long Live the Empire | Completed | [Directory](./chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md) |
 
 #### Side
 

@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "bsp-o-cs-2-r-217-wolve-yuanzhi"
+  title:
+    chinese: "Beastshield · Warm Archive: Oath of Home"
+    english: "兽盾·温暖存档：家园誓约"
+  format: "chaptered-story"
+  form_type: "cs"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "beastshield-paradise"

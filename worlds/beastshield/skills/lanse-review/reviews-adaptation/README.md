@@ -15,12 +15,12 @@
 |------|------|------|
 | [`short-stories/bs-a-s-1-agent-infiltration.md`](short-stories/bs-a-s-1-agent-infiltration.md) | 潜入者之焰（特工局·雷炎寰） | ✅ 已完成 |
 | [`short-stories/bs-a-s-2-vr-newbie.md`](short-stories/bs-a-s-2-vr-newbie.md) | 第一场游戏（VR新人·陈默） | ✅ 已完成 |
-| [`short-stories/bs-a-s-3-agent-bureau-graduation/`](short-stories/bs-a-s-3-agent-bureau-graduation/) | 特工局毕业实习 | ⏳ 待审 |
-| [`short-stories/series-1-sentry-elimination/`](short-stories/series-1-sentry-elimination/) | 哨兵清除系列 | ⏳ 待审 |
-| [`short-stories/series-2-daily-hunt/`](short-stories/series-2-daily-hunt/) | 日常狩猎系列 | ⏳ 待审 |
-| [`short-stories/series-3-massacre-cleanup/`](short-stories/series-3-massacre-cleanup/) | 屠杀清理系列 | ⏳ 待审 |
-| [`short-stories/series-4-fetish-sessions/`](short-stories/series-4-fetish-sessions/) | Fetish Sessions | ⏳ 待审 |
-| [`short-stories/series-5-original-echoes/`](short-stories/series-5-original-echoes/) | 原作回声系列 | ⏳ 待审 |
+| [`short-stories/bs-a-s-3-agent-bureau-graduation/`](../../../adaptation-works/short-stories/bs-a-s-3-agent-bureau-graduation/) | 特工局毕业实习 | ⏳ 待审 |
+| [`short-stories/series-1-sentry-elimination/`](../../../adaptation-works/short-stories/series-1-sentry-elimination/) | 哨兵清除系列 | ⏳ 待审 |
+| [`short-stories/series-2-daily-hunt/`](../../../adaptation-works/short-stories/series-2-daily-hunt/) | 日常狩猎系列 | ⏳ 待审 |
+| [`short-stories/series-3-massacre-cleanup/`](../../../adaptation-works/short-stories/series-3-massacre-cleanup/) | 屠杀清理系列 | ⏳ 待审 |
+| [`short-stories/series-4-fetish-sessions/`](../../../adaptation-works/short-stories/series-4-fetish-sessions/) | Fetish Sessions | ⏳ 待审 |
+| [`short-stories/series-5-original-echoes/`](../../../adaptation-works/short-stories/series-5-original-echoes/) | 原作回声系列 | ⏳ 待审 |
 
 ### 分章故事集
 
@@ -29,7 +29,7 @@
 | [`chaptered-stories/bs-a-cm-1-sanguipendium/`](chaptered-stories/bs-a-cm-1-sanguipendium/) | 血酬淘汰赛 | 12章 | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cm-2-moying/`](chaptered-stories/bs-a-cm-2-moying/) | 魔影 | 14章 | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cs-1-shorts/`](chaptered-stories/bs-a-cs-1-shorts/) | 兽盾日常切片 | 9章 | ✅ 已完成 |
-| [`chaptered-stories/bs-a-cs-2-birthday-deaths-of-uniforms/`](chaptered-stories/bs-a-cs-2-birthday-deaths-of-uniforms/) | 制服生日死亡 | — | ⏳ 待审 |
+| [`chaptered-stories/bs-a-cs-2-birthday-deaths-of-uniforms/`](../../../adaptation-works/chaptered-stories/bs-a-cs-2-birthday-deaths-of-uniforms/) | 制服生日死亡 | — | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cs-3-all-clear/`](chaptered-stories/bs-a-cs-3-all-clear/) | 清场 | — | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cs-4-yanliang/`](chaptered-stories/bs-a-cs-4-yanliang/) | 炎魉（改编版） | — | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cs-5-beastshield-chronicles/`](chaptered-stories/bs-a-cs-5-beastshield-chronicles/) | 兽盾编年史 | — | ⏳ 待审 |
@@ -42,8 +42,8 @@
 | [`chaptered-stories/bs-a-cs-12-mo-quan/`](chaptered-stories/bs-a-cs-12-mo-quan/) | 墨犬（改编版） | — | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cs-13-farmhouse/`](chaptered-stories/bs-a-cs-13-farmhouse/) | 兽盾农家乐 | 多卷 | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cs-14-save-us/`](chaptered-stories/bs-a-cs-14-save-us/) | 救赎 | — | ⏳ 待审 |
-| [`chaptered-stories/bs-a-cs-15-hell-bull/`](chaptered-stories/bs-a-cs-15-hell-bull/) | 地狱牛 | — | ⏳ 待审 |
-| [`chaptered-stories/bs-a-cs-16-bear-captain/`](chaptered-stories/bs-a-cs-16-bear-captain/) | 熊队长 | — | ⏳ 待审 |
+| [`chaptered-stories/bs-a-cs-15-hell-bull/`](../../../adaptation-works/chaptered-stories/bs-a-cs-15-hell-bull/) | 地狱牛 | — | ⏳ 待审 |
+| [`chaptered-stories/bs-a-cs-16-bear-captain/`](../../../adaptation-works/chaptered-stories/bs-a-cs-16-bear-captain/) | 熊队长 | — | ⏳ 待审 |
 | [`chaptered-stories/bs-a-cs-17-moying/`](chaptered-stories/bs-a-cs-17-moying/) | 魔影（另一版本） | 10章 | ⏳ 待审 |
 
 ---

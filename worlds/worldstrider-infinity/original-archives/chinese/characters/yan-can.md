@@ -2,7 +2,7 @@
 
 > 本档案整合**原作设定**、**原作者对话**与**新版改编故事**（ch-1至ch-5）的完整角色信息。
 >
-旧版档案已归档至：[history/v0-character-profile-yan-can.md](../chaptered-stories/main/yan-sui/history/v0-character-profile-yan-can.md)
+旧版档案已归档至：[history/v0-character-profile-yan-can.md](../chaptered-stories/main/wi-o-cs-1-yan-sui/.process/history/v0-character-profile-yan-can.md)
 
 ---
 
@@ -387,9 +387,9 @@
 - **《雪停之前》claude-synth-v2**：Claude 重写，单章连续叙事，设定一致性最佳
 - **《雪夜》snow-night-v2**：DeepSeek 改写，氛围描写优秀
 - **《天亮之前》before-dawn-v2**：DeepSeek 改写，第一人称视角
-- **v3 版本**（基于 [`CORRECTED_GUIDE.md`](../chaptered-stories/main/yan-sui/branches/yan-can-canon-death/CORRECTED_GUIDE.md)）：严格遵循 2026-05-07/08 暮游口述原设的正统版本
+- **v3 版本**（基于 [`CORRECTED_GUIDE.md`](../chaptered-stories/main/wi-o-cs-1-yan-sui/.process/history/branches/yan-can-canon-death/CORRECTED_GUIDE.md)）：严格遵循 2026-05-07/08 暮游口述原设的正统版本
 
-详细对比分析见：[`yan-sui/discussions/version-comparison-yi-an.md`](../chaptered-stories/main/yan-sui/discussions/version-comparison-yi-an.md)
+详细对比分析见：[`yan-sui/discussions/version-comparison-yi-an.md`](../chaptered-stories/main/wi-o-cs-1-yan-sui/.process/ai-discussion/version-comparison-yi-an.md)
 
 ---
 
@@ -419,7 +419,7 @@
 
 ### 改编来源（死亡线）
 
-见 [`yan-sui/branches/yan-can-canon-death/`](../chaptered-stories/main/yan-sui/branches/yan-can-canon-death/)
+见 [`yan-sui/branches/yan-can-canon-death/`](../chaptered-stories/main/wi-o-cs-1-yan-sui/.process/history/branches/yan-can-canon-death/)
 
 ---
 

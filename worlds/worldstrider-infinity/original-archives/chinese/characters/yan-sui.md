@@ -2,7 +2,7 @@
 
 > 本档案整合**原作设定**、**原作者对话**与**新版改编故事**（ch-1至ch-5）的完整角色信息。
 >
-旧版档案已归档至：[history/v0-character-profile-yan-sui.md](../chaptered-stories/main/yan-sui/history/v0-character-profile-yan-sui.md)
+旧版档案已归档至：[history/v0-character-profile-yan-sui.md](../chaptered-stories/main/wi-o-cs-1-yan-sui/.process/history/v0-character-profile-yan-sui.md)
 
 ---
 
@@ -305,7 +305,7 @@
 
 ### 改编来源（死亡线）
 
-见 [`yan-sui/branches/yan-can-canon-death/`](../chaptered-stories/main/yan-sui/branches/yan-can-canon-death/)
+见 [`yan-sui/branches/yan-can-canon-death/`](../chaptered-stories/main/wi-o-cs-1-yan-sui/.process/history/branches/yan-can-canon-death/)
 
 ---
 

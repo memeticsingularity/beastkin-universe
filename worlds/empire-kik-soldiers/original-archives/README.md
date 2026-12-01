@@ -23,7 +23,7 @@ Original archives for *Long Live the Empire*, a dark sci-fi military web novel c
 
 | 编码 | 中文标题 | 英文标题 | 标签 | 链接 |
 |------|---------|---------|------|------|
-| `eks-o-cm-1` | 帝国万岁 | Long Live the Empire | 主线,科幻,军事 | [目录](chinese/chaptered-stories/main/README.md) |
+| `eks-o-cm-1` | 帝国万岁 | Long Live the Empire | 主线,科幻,军事 | [目录](./chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md) |
 | `eks-o-cs-1` | 潜伏 | Lurking | 支线,科幻,军事,潜入 | [目录](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 
 ### 短篇 / Short Stories
@@ -40,7 +40,7 @@ No short stories yet.
 
 | Code | Title | Tags | Link |
 |------|-------|------|------|
-| `eks-o-cm-1` | Long Live the Empire | main,sci-fi,military | [Directory](english/chaptered-stories/main/README.md) |
+| `eks-o-cm-1` | Long Live the Empire | main,sci-fi,military | [Directory](./english/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md) |
 | `eks-o-cs-1` | Lurking | side,sci-fi,military,stealth | [Directory](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 
 ### Short Stories
@@ -57,19 +57,19 @@ No short stories yet.
 
 | 标签 | 作品 |
 |------|------|
-| `主线` | [帝国万岁](chinese/chaptered-stories/main/README.md) |
+| `主线` | [帝国万岁](./chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md) |
 | `支线` | [潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
-| `科幻` | [帝国万岁](chinese/chaptered-stories/main/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
-| `军事` | [帝国万岁](chinese/chaptered-stories/main/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
+| `科幻` | [帝国万岁](./chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
+| `军事` | [帝国万岁](./chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 | `潜入` | [潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 
 ### 按兽人类型 / By Species
 
 | 类型 | 作品 |
 |------|------|
-| `虎兽人` | [帝国万岁](chinese/chaptered-stories/main/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
-| `狼兽人` | [帝国万岁](chinese/chaptered-stories/main/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
-| `熊兽人` | [帝国万岁](chinese/chaptered-stories/main/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
+| `虎兽人` | [帝国万岁](./chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
+| `狼兽人` | [帝国万岁](./chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
+| `熊兽人` | [帝国万岁](./chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md)、[潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 | `豹兽人` | [潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 | `牛兽人` | [潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 | `野猪兽人` | [潜伏](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
@@ -83,10 +83,10 @@ No short stories yet.
 
 | Tag | Works |
 |-----|-------|
-| `main` | [Long Live the Empire](english/chaptered-stories/main/README.md) |
+| `main` | [Long Live the Empire](./english/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md) |
 | `side` | [Lurking](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
-| `sci-fi` | [Long Live the Empire](english/chaptered-stories/main/README.md), [Lurking](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
-| `military` | [Long Live the Empire](english/chaptered-stories/main/README.md), [Lurking](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
+| `sci-fi` | [Long Live the Empire](./english/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md), [Lurking](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
+| `military` | [Long Live the Empire](./english/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md), [Lurking](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 | `stealth` | [Lurking](chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
 
 ---

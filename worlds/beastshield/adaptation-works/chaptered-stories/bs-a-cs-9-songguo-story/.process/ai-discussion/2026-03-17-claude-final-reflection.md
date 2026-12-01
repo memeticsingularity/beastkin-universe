@@ -207,7 +207,7 @@ DeepSeek 出色地展开了用户的"斩杀线"概念：
 2. **再读love分支**（`love/ch-x-love.md`）：体验另一种可能性
 3. **参考分析文档**：
     - [
-      `deepseek/2026-03-17-story-analysis-and-reflection.md`](../deepseek/2026-03-17-story-analysis-and-reflection.md) ——
+      `deepseek/2026-03-17-story-analysis-and-reflection.md`](./2026-03-17-story-analysis-and-reflection.md) ——
       深度心理分析
     - [
       `insights/2026-03-17-dual-ai-analysis-comparison.md`](./2026-03-17-dual-ai-analysis-comparison.md) ——

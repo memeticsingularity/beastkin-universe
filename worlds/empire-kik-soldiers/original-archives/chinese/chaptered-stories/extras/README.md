@@ -26,9 +26,9 @@
 
 | 编号 | 中文标题 | 英文标题 | 时间线 | 核心角色 | 章节数 | 链接 |
 |:--:|:--|:--|:--|:--:|:--:|:--|
-| extra-001 | 番外一 · 后日谈短篇合集 | Post-Empire Short Stories | vol-7后 / 帝国初期 | 虎猛、各路基尅兵 | 9章 | [目录](extra-001/README.md) |
-| extra-002 | 番外二 · 虎猛的进食与巡查 | Humeng's Inspection | vol-7后 | 虎猛、蓝袜兵、黑袜兵 | 7章 | [目录](extra-002/README.md) |
-| extra-003 | 番外三 · 帕图斯的精液操控 | Patuus the Semen Manipulator | 主线平行时间 | 帕图斯（野猪兽人少年） | 18章 | [目录](extra-003/README.md) |
+| extra-001 | 番外一 · 后日谈短篇合集 | Post-Empire Short Stories | vol-7后 / 帝国初期 | 虎猛、各路基尅兵 | 9章 | [目录](./eks-o-e-001/README.md) |
+| extra-002 | 番外二 · 虎猛的进食与巡查 | Humeng's Inspection | vol-7后 | 虎猛、蓝袜兵、黑袜兵 | 7章 | [目录](./eks-o-e-002/README.md) |
+| extra-003 | 番外三 · 帕图斯的精液操控 | Patuus the Semen Manipulator | 主线平行时间 | 帕图斯（野猪兽人少年） | 18章 | [目录](./eks-o-e-003/README.md) |
 
 ---
 

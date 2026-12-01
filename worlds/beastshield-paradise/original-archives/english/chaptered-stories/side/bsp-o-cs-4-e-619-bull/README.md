@@ -73,7 +73,7 @@ In the abandoned slaughterhouse on the eastern outskirts of White Capital, the a
 
 ## Chapter List / 章节列表
 
-- [Chapter 1: Iron Hoof's Vow / 第一章：铁蹄的誓言](ch-001.md)
+- [Chapter 1: Iron Hoof's Vow / 第一章：铁蹄的誓言](./chapters/ch-001.md)
 
 ---
 

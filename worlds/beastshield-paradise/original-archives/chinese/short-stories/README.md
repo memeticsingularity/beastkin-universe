@@ -21,8 +21,8 @@ Short stories are self-contained single pieces, concise in length, focusing on a
 
 | 编码 | 中文标题 | 英文标题 | 状态 | 标签 | 链接 |
 |------|---------|---------|------|------|------|
-| `bsp-o-s-1` | 他们成了我的家人（模组版） | They Become My Family (Modded) | 已完成 | 短篇,治愈,家园 | [阅读](bsp-o-s-1-they-become-my-family-modded.md) |
-| `bsp-o-s-2` | 他们成了我的家人（温柔重置版） | They Become My Family (Gentle Reset) | 已完成 | 短篇,治愈,家园 | [阅读](bsp-o-s-2-they-become-my-family-gentle-reset.md) |
+| `bsp-o-s-1` | 他们成了我的家人（模组版） | They Become My Family (Modded) | 已完成 | 短篇,治愈,家园 | [阅读](./bsp-o-s-1-they-become-my-family-modded/chapters/bsp-o-s-1-they-become-my-family-modded.md) |
+| `bsp-o-s-2` | 他们成了我的家人（温柔重置版） | They Become My Family (Gentle Reset) | 已完成 | 短篇,治愈,家园 | [阅读](./bsp-o-s-2-they-become-my-family-gentle-reset/chapters/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
 
 ---
 
@@ -30,8 +30,8 @@ Short stories are self-contained single pieces, concise in length, focusing on a
 
 | Code | Title | Status | Tags | Link |
 |------|-------|--------|------|------|
-| `bsp-o-s-1` | They Become My Family (Modded) | Completed | short,healing,home | [Read](bsp-o-s-1-they-become-my-family-modded.md) |
-| `bsp-o-s-2` | They Become My Family (Gentle Reset) | Completed | short,healing,home | [Read](bsp-o-s-2-they-become-my-family-gentle-reset.md) |
+| `bsp-o-s-1` | They Become My Family (Modded) | Completed | short,healing,home | [Read](./bsp-o-s-1-they-become-my-family-modded/chapters/bsp-o-s-1-they-become-my-family-modded.md) |
+| `bsp-o-s-2` | They Become My Family (Gentle Reset) | Completed | short,healing,home | [Read](./bsp-o-s-2-they-become-my-family-gentle-reset/chapters/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
 
 ---
 

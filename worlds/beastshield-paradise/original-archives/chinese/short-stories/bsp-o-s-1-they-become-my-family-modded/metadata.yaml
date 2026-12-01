@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "bsp-o-s-1-they-become-my-family-modded"
+  title:
+    chinese: "他们成为我的家人（魔改版）"
+    english: "They Become My Family (Modded)"
+  format: "short-story"
+  form_type: "s"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "beastshield-paradise"

@@ -225,8 +225,9 @@ function checkWorld(w) {
 
   // 5) 世界级散落正文（W2 的另一面）：作品目录之外不应出现 ch-*.md
   //    跳过讨论/分析/过程类目录（其中的 ch-*-analysis.md 等不是正文）
+  //    skills/ 是世界级 agent skill，内部可能含评审样章（ch-*.md 副本），同样不是作品正文
   const NON_STORY_DIRS = new Set(['ai-discussion', 'ai-discuss', 'insights', 'check', 'opt', 'process',
-    'qa-session', 'setting', 'settings', 'tech', '_guides', 'history', 'archive', 'notes', 'draft', 'drafts']);
+    'qa-session', 'setting', 'settings', 'tech', '_guides', 'history', 'archive', 'notes', 'draft', 'drafts', 'skills']);
   const loose = [];
   (function scan(d) {
     for (const e of listDir(d)) {

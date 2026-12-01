@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "bso-o-cm-1-first-volume"
+  title:
+    chinese: "兽游世界OL 第一卷"
+    english: "Beastshield Online Vol.1"
+  format: "chaptered-story"
+  form_type: "cm"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "beastshield-online"

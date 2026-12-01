@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "bsp-o-cs-7-yanliang"
+  title:
+    chinese: "Yan & Liang: Ghosts of the Recruit Base"
+    english: "炎魉：新兵基地的幽灵"
+  format: "chaptered-story"
+  form_type: "cs"
+  status: "planning"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "beastshield-paradise"

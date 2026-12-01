@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "wi-o-cs-1-yan-sui"
+  title:
+    chinese: "《从字里行间捞起你：岁与参》故事管理系统"
+    english: "Fishing You Out from Between the Lines: Sui and Can Story Management System"
+  format: "chaptered-story"
+  form_type: "cs"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "worldstrider-infinity"

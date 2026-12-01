@@ -38,12 +38,12 @@
 
 | Code | Title | Tags | Link |
 |------|-------|------|------|
-| `bs-o-s-1-farm-inn` | Beast Shield Farmhouse | `mystery` `dark` `farm` | [Read](short-stories/bs-o-s-1-farm-inn.md) |
-| `bs-o-s-2-blackstone` | Blackstone | `action` `thriller` `bounty-hunter` | [Read](short-stories/bs-o-s-2-blackstone.md) |
-| `bs-o-s-3-blackstone-2` | Blackstone 2 | `action` `thriller` `night-raid` | [Read](short-stories/bs-o-s-3-blackstone-2.md) |
-| `bs-o-s-4-captive-delivery` | Captive Delivery | `psychological` `thriller` `captive` | [Read](short-stories/bs-o-s-4-captive-delivery.md) |
-| `bs-o-s-5-employee-diary` | Beast Shield Employee's Day | `diary` `thriller` `survival` | [Read](short-stories/bs-o-s-5-employee-diary.md) |
-| `bs-o-s-6-night-raid` | Night Raid | `thriller` `infiltration` `night-raid` | [Read](short-stories/bs-o-s-6-night-raid.md) |
+| `bs-o-s-1-farm-inn` | Beast Shield Farmhouse | `mystery` `dark` `farm` | [Read](./short-stories/bs-o-s-1-farm-inn/chapters/bs-o-s-1-farm-inn.md) |
+| `bs-o-s-2-blackstone` | Blackstone | `action` `thriller` `bounty-hunter` | [Read](./short-stories/bs-o-s-2-blackstone/chapters/bs-o-s-2-blackstone.md) |
+| `bs-o-s-3-blackstone-2` | Blackstone 2 | `action` `thriller` `night-raid` | [Read](./short-stories/bs-o-s-3-blackstone-2/chapters/bs-o-s-3-blackstone-2.md) |
+| `bs-o-s-4-captive-delivery` | Captive Delivery | `psychological` `thriller` `captive` | [Read](./short-stories/bs-o-s-4-captive-delivery/chapters/bs-o-s-4-captive-delivery.md) |
+| `bs-o-s-5-employee-diary` | Beast Shield Employee's Day | `diary` `thriller` `survival` | [Read](./short-stories/bs-o-s-5-employee-diary/chapters/bs-o-s-5-employee-diary.md) |
+| `bs-o-s-6-night-raid` | Night Raid | `thriller` `infiltration` `night-raid` | [Read](./short-stories/bs-o-s-6-night-raid/chapters/bs-o-s-6-night-raid.md) |
 
 ---
 

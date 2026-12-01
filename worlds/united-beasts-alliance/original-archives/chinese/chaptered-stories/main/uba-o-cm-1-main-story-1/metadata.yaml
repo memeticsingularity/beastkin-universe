@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "uba-o-cm-1-main-story-1"
+  title:
+    chinese: "《万兽盟》主线故事"
+    english: ""
+  format: "chaptered-story"
+  form_type: "cm"
+  status: "updating"
+  location: "original-archives"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "full-original"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: ""
+  start_date: "2026-12-01"
+  last_update: "2026-12-01"
+  universe_based_on: "united-beasts-alliance"

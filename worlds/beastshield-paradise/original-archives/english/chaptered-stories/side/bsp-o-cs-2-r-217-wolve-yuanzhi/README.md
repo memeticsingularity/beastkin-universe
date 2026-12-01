@@ -109,10 +109,10 @@ This archive focuses on the **"Warm Archive"** timeline, centered on **Wolf Yuan
 
 ## Chapters and Documents / 章节与文档
 
-- [Canon Archive / 正史归档](archive.md) — Complete story脉络 and character profiles / 完整故事脉络与人物档案
-- [AI Discussion 1 / AI讨论记录1](ai-discussion-1.md)
-- [AI Discussion 2 / AI讨论记录2](ai-discussion-2.md)
-- [Drafts / 草稿目录](draft/)
+- [Canon Archive / 正史归档](.process/archive/archive.md) — Complete story脉络 and character profiles / 完整故事脉络与人物档案
+- [AI Discussion 1 / AI讨论记录1](.process/ai-discussion/ai-discussion-1.md)
+- [AI Discussion 2 / AI讨论记录2](.process/ai-discussion/ai-discussion-2.md)
+- [Drafts / 草稿目录](.process/history/)
 
 ---
 

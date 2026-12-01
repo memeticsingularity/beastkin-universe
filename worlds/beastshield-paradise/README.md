@@ -70,18 +70,18 @@ For detailed settings, see: [settings/](settings/)
 
 | 编码 | 中文名 | 英文名 | 🔞 | 💀 | 🧠 | 🎯 | 链接 |
 |------|--------|--------|:--:|:--:|:--:|:--:|------|
-| `bsp-o-cm-main` | 兽盾乐园 · 主线故事 | Beastshield Paradise · Main Story | Lv.3 | Lv.2 | Lv.3 | `HE` `救赎` `家园誓约` | [目录](original-archives/chinese/chaptered-stories/main/README.md) |
+| `bsp-o-cm-1-main-story-1` | 兽盾乐园 · 主线故事 | Beastshield Paradise · Main Story | Lv.3 | Lv.2 | Lv.3 | `HE` `救赎` `家园誓约` | [目录](./original-archives/chinese/chaptered-stories/main/bsp-o-cm-1-main-story-1/README.md) |
 | `bsp-o-cs-1-g-277` | 夜哨无声 | Silent Night Watch | Lv.2 | Lv.1 | Lv.2 | `HE` `新生` `治愈` | [目录](original-archives/chinese/chaptered-stories/side/bsp-o-cs-1-g-277-green-bull-azhuang/README.md) |
 | `bsp-o-cs-2-r-217` | 兽盾·温暖存档：家园誓约 | Beastshield · Warm Archive: Oath of Home | Lv.3 | Lv.2 | Lv.3 | `HE` `婚礼` `家园誓约` | [目录](original-archives/chinese/chaptered-stories/side/bsp-o-cs-2-r-217-wolve-yuanzhi/README.md) |
 | `bsp-o-cs-3-e-847` | 后巷的筹码：雷山 | Back Alley Bargain: Leishan | Lv.3 | Lv.2 | Lv.3 | `随从结局` `开放式` | [目录](original-archives/chinese/chaptered-stories/side/bsp-o-cs-3-e-847-tiger/README.md) |
 | `bsp-o-cs-4-e-619` | 铁蹄的誓言：铁蹄 | Iron Hoof's Vow: Tieti | Lv.3 | Lv.3 | Lv.3 | `赎罪` `随从结局` | [目录](original-archives/chinese/chaptered-stories/side/bsp-o-cs-4-e-619-bull/README.md) |
 | `bsp-o-cs-5-e-302` | 冻土下的温柔：山敦 | Frozen Earth Beneath: Shandun | Lv.3 | Lv.3 | Lv.3 | `牺牲` `守护` `随从结局` | [目录](original-archives/chinese/chaptered-stories/side/bsp-o-cs-5-e-302-bear/README.md) |
-| `bsp-o-cs-6-e-` | 暗影中的利刃与晨曦：锋牙 | Blade in Shadow and Morning Light: Fengya | Lv.3 | Lv.3 | Lv.3 | `随从结局` | [目录](original-archives/chinese/chaptered-stories/side/bsp-o-cs-6-e-/README.md) |
+| `bsp-o-cs-6-e-fengya` | 暗影中的利刃与晨曦：锋牙 | Blade in Shadow and Morning Light: Fengya | Lv.3 | Lv.3 | Lv.3 | `随从结局` | [目录](./original-archives/chinese/chaptered-stories/side/bsp-o-cs-6-e-fengya/README.md) |
 | `bsp-o-cs-7-yanliang` | 炎魉：新兵基地的幽灵 | Yan & Liang: Ghosts of the Recruit Base | Lv.3 | Lv.3 | Lv.2 | `赏金猎杀` | [目录](original-archives/chinese/chaptered-stories/side/bsp-o-cs-7-yanliang/README.md) |
-| `6-r-302-wolve` | R-302：灰狼狙击手 | R-302: Gray Wolf Sniper | Lv.3 | Lv.2 | Lv.3 | `HE` `救赎` | [目录](original-archives/chinese/chaptered-stories/side/6-r-302-wolve/README.md) |
-| `7-e-419-bear` | E-419：笨重的珍宝 | E-419: The Cumbersome Treasure | Lv.2 | Lv.1 | Lv.2 | `HE` `救赎` | [目录](original-archives/chinese/chaptered-stories/side/7-e-419-bear/README.md) |
-| `bsp-o-s-1` | 他们成为我的家人（魔改版） | They Become My Family (Modded) | — | — | — | `HE` `温馨` | [阅读](original-archives/chinese/short-stories/bsp-o-s-1-they-become-my-family-modded.md) |
-| `bsp-o-s-2` | 他们成为我的家人（温柔重置版） | They Become My Family (Gentle Reset) | — | — | — | `HE` `温馨` | [阅读](original-archives/chinese/short-stories/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
+| `bsp-o-cs-8-r-302-wolve` | R-302：灰狼狙击手 | R-302: Gray Wolf Sniper | Lv.3 | Lv.2 | Lv.3 | `HE` `救赎` | [目录](./original-archives/chinese/chaptered-stories/side/bsp-o-cs-8-r-302-wolve/README.md) |
+| `bsp-o-cs-9-e-419-bear` | E-419：笨重的珍宝 | E-419: The Cumbersome Treasure | Lv.2 | Lv.1 | Lv.2 | `HE` `救赎` | [目录](./original-archives/chinese/chaptered-stories/side/bsp-o-cs-9-e-419-bear/README.md) |
+| `bsp-o-s-1-they-become-my-family-modded` | 他们成为我的家人（魔改版） | They Become My Family (Modded) | — | — | — | `HE` `温馨` | [阅读](./original-archives/chinese/short-stories/bsp-o-s-1-they-become-my-family-modded/chapters/bsp-o-s-1-they-become-my-family-modded.md) |
+| `bsp-o-s-2-they-become-my-family-gentle-reset` | 他们成为我的家人（温柔重置版） | They Become My Family (Gentle Reset) | — | — | — | `HE` `温馨` | [阅读](./original-archives/chinese/short-stories/bsp-o-s-2-they-become-my-family-gentle-reset/chapters/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
 
 ### 4.2 改编作品 / Adaptation Works
 

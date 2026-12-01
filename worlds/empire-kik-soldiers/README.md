@@ -85,11 +85,11 @@ Extra-exclusive settings: [Extra-001](settings/2-story-specific-settings/extra-0
 
 | 编码 | 中文名 | 英文名 | 🔞 | 💀 | 🧠 | 🎯 | 链接 |
 |------|--------|--------|:--:|:--:|:--:|:--:|------|
-| `eks-o-cm-1-long-live-the-empire` | 帝国万岁 | Long Live the Empire | Lv.4 | Lv.5 | Lv.4 | `帝国胜利` `文明终结` | [目录](original-archives/chinese/chaptered-stories/main/README.md) |
+| `eks-o-cm-1-long-live-the-empire` | 帝国万岁 | Long Live the Empire | Lv.4 | Lv.5 | Lv.4 | `帝国胜利` `文明终结` | [目录](./original-archives/chinese/chaptered-stories/main/eks-o-cm-1-long-live-the-empire/README.md) |
 | `eks-o-cs-1-lurking` | 潜伏 | Lurking | — | — | — | `支线` | [目录](original-archives/chinese/chaptered-stories/side/eks-o-cs-1-lurking/README.md) |
-| `eks-o-e-001` | 番外 001 | Extra 001 | — | — | — | `番外` | [目录](original-archives/chinese/chaptered-stories/extras/extra-001/README.md) |
-| `eks-o-e-002` | 番外 002 | Extra 002 | — | — | — | `番外` | [目录](original-archives/chinese/chaptered-stories/extras/extra-002/README.md) |
-| `eks-o-e-003` | 番外 003 | Extra 003 | — | — | — | `番外` | [目录](original-archives/chinese/chaptered-stories/extras/extra-003/README.md) |
+| `eks-o-e-001` | 番外 001 | Extra 001 | — | — | — | `番外` | [目录](./original-archives/chinese/chaptered-stories/extras/eks-o-e-001/README.md) |
+| `eks-o-e-002` | 番外 002 | Extra 002 | — | — | — | `番外` | [目录](./original-archives/chinese/chaptered-stories/extras/eks-o-e-002/README.md) |
+| `eks-o-e-003` | 番外 003 | Extra 003 | — | — | — | `番外` | [目录](./original-archives/chinese/chaptered-stories/extras/eks-o-e-003/README.md) |
 
 ### 4.2 改编作品 / Adaptation Works
 

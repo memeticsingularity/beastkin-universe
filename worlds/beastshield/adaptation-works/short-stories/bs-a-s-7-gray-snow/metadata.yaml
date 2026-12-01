@@ -1,0 +1,21 @@
+# Beastkin Universe Metadata v3.0
+work:
+  code: "bs-a-s-7-gray-snow"
+  title:
+    chinese: "灰雪"
+    english: "Gray Snow"
+  format: "short-story"
+  form_type: "s"
+  status: "planning"
+  location: "adaptation-works"
+  subtype: ""
+  promotion_status: "not_eligible"
+  work_type: "adaptation"
+  tags: []
+  content_warnings: []
+
+creation:
+  author: "AI (DeepSeek)"
+  start_date: "2026-09-14"
+  last_update: "2026-09-14"
+  universe_based_on: "beastshield"

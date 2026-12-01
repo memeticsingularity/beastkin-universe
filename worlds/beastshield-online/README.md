@@ -88,7 +88,7 @@ For detailed settings, see: [settings/](settings/)
 
 | 编码 | 中文名 | 英文名 | 🔞 | 💀 | 🧠 | 🎯 | 链接 |
 |------|--------|--------|:--:|:--:|:--:|:--:|------|
-| `bso-o-cm-1-first-volume` | 兽游世界OL 第一卷 | Beastshield Online Vol.1 | Lv.4 | Lv.4 | Lv.2 | `未完待续` `VR网游` | [目录](original-archives/chinese/chaptered-stories/main/) |
+| `bso-o-cm-1-first-volume` | 兽游世界OL 第一卷 | Beastshield Online Vol.1 | Lv.4 | Lv.4 | Lv.2 | `未完待续` `VR网游` | [目录](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
 
 ### 4.2 改编作品 / Adaptation Works
 
@@ -104,7 +104,7 @@ For detailed settings, see: [settings/](settings/)
 
 | Code | Title | Tags | Link |
 |------|-------|------|------|
-| `bso-o-cm-1-first-volume` | Beastshield Online Vol.1 | `vr-game`, `combat`, `dog` | [Directory](original-archives/chinese/chaptered-stories/main/) |
+| `bso-o-cm-1-first-volume` | Beastshield Online Vol.1 | `vr-game`, `combat`, `dog` | [Directory](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
 
 ### Adaptation Works
 
@@ -120,16 +120,16 @@ For detailed settings, see: [settings/](settings/)
 
 | 类型 | 作品 |
 |------|------|
-| 犬 / Dog | [第一卷](original-archives/chinese/chaptered-stories/main/) |
-| 虎 / Tiger | [第一卷](original-archives/chinese/chaptered-stories/main/) |
-| 狼 / Wolf | [第一卷](original-archives/chinese/chaptered-stories/main/) |
+| 犬 / Dog | [第一卷](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
+| 虎 / Tiger | [第一卷](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
+| 狼 / Wolf | [第一卷](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
 
 ### 按内容标签 / By Tags
 
 | 标签 | 作品 |
 |------|------|
-| `vr-game` | [第一卷](original-archives/chinese/chaptered-stories/main/) · [续写](adaptation-works/chaptered-stories/bso-a-cs-1-sequel/) |
-| `combat` | [第一卷](original-archives/chinese/chaptered-stories/main/) |
+| `vr-game` | [第一卷](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) · [续写](adaptation-works/chaptered-stories/bso-a-cs-1-sequel/) |
+| `combat` | [第一卷](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
 
 ---
 
@@ -139,16 +139,16 @@ For detailed settings, see: [settings/](settings/)
 
 | Species | Works |
 |---------|-------|
-| Dog | [Vol.1](original-archives/chinese/chaptered-stories/main/) |
-| Tiger | [Vol.1](original-archives/chinese/chaptered-stories/main/) |
-| Wolf | [Vol.1](original-archives/chinese/chaptered-stories/main/) |
+| Dog | [Vol.1](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
+| Tiger | [Vol.1](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
+| Wolf | [Vol.1](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
 
 ### By Tags
 
 | Tag | Works |
 |-----|-------|
-| `vr-game` | [Vol.1](original-archives/chinese/chaptered-stories/main/) · [Sequel](adaptation-works/chaptered-stories/bso-a-cs-1-sequel/) |
-| `combat` | [Vol.1](original-archives/chinese/chaptered-stories/main/) |
+| `vr-game` | [Vol.1](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) · [Sequel](adaptation-works/chaptered-stories/bso-a-cs-1-sequel/) |
+| `combat` | [Vol.1](original-archives/chinese/chaptered-stories/main/bso-o-cm-1-first-volume/README.md) |
 
 ---
 

@@ -12,12 +12,12 @@
 
 | Code | English Title | Chinese Title | Tags | Link |
 |------|---------------|---------------|------|------|
-| `bs-o-s-1-farm-inn` | Beast Shield Farmhouse | 兽盾农家乐 | `mystery` `dark` `farm` `experiment` `revenge` | [Read](bs-o-s-1-farm-inn.md) |
-| `bs-o-s-2-blackstone` | Blackstone | 黑石 | `action` `thriller` `bounty-hunter` `infiltration` | [Read](bs-o-s-2-blackstone.md) |
-| `bs-o-s-3-blackstone-2` | Blackstone 2 | 黑石2 | `action` `thriller` `night-raid` `hunting` | [Read](bs-o-s-3-blackstone-2.md) |
-| `bs-o-s-4-captive-delivery` | Captive Delivery | 俘虏快递 | `psychological` `thriller` `captive` `moral-dilemma` | [Read](bs-o-s-4-captive-delivery.md) |
-| `bs-o-s-5-employee-diary` | Beast Shield Employee's Day | 兽盾员工的一天 | `diary` `thriller` `survival` `massacre` | [Read](bs-o-s-5-employee-diary.md) |
-| `bs-o-s-6-night-raid` | Night Raid | 夜袭 | `thriller` `infiltration` `night-raid` `humiliating-execution` | [Read](bs-o-s-6-night-raid.md) |
+| `bs-o-s-1-farm-inn` | Beast Shield Farmhouse | 兽盾农家乐 | `mystery` `dark` `farm` `experiment` `revenge` | [Read](./bs-o-s-1-farm-inn/chapters/bs-o-s-1-farm-inn.md) |
+| `bs-o-s-2-blackstone` | Blackstone | 黑石 | `action` `thriller` `bounty-hunter` `infiltration` | [Read](./bs-o-s-2-blackstone/chapters/bs-o-s-2-blackstone.md) |
+| `bs-o-s-3-blackstone-2` | Blackstone 2 | 黑石2 | `action` `thriller` `night-raid` `hunting` | [Read](./bs-o-s-3-blackstone-2/chapters/bs-o-s-3-blackstone-2.md) |
+| `bs-o-s-4-captive-delivery` | Captive Delivery | 俘虏快递 | `psychological` `thriller` `captive` `moral-dilemma` | [Read](./bs-o-s-4-captive-delivery/chapters/bs-o-s-4-captive-delivery.md) |
+| `bs-o-s-5-employee-diary` | Beast Shield Employee's Day | 兽盾员工的一天 | `diary` `thriller` `survival` `massacre` | [Read](./bs-o-s-5-employee-diary/chapters/bs-o-s-5-employee-diary.md) |
+| `bs-o-s-6-night-raid` | Night Raid | 夜袭 | `thriller` `infiltration` `night-raid` `humiliating-execution` | [Read](./bs-o-s-6-night-raid/chapters/bs-o-s-6-night-raid.md) |
 
 ---
 

@@ -3,15 +3,18 @@
 > 由全库结构统一迁移（2026-09-17 ~ 09-22）生成。机械可判定项已全部处理；下列各项**需要作者判断**，
 > 故未自动改动。处理完请跑 `node scripts/qa/run-all.js` 复核。
 
-当前状态（2026-09-22）：
+当前状态（2026-12-02）：
 - `check-links` **0 失效**
-- `check-structure`（作品层）**58 作品 0 不合规**
-- `check-structure --world`（世界观层）**10 世界观 8 项不合规** —— 全部是同一类「散落正文未建成作品」，见 §零
-- `check-format` 16 项不合规（缺章节标题，内容待办）
+- `check-structure`（作品层）**103 作品 0 不合规**
+- `check-structure --world`（世界观层）**10 世界观 0 不合规**
+- `check-format` 硬性项 **0 不合规**（v4.0 迁移欠债仍在统计，见 `story-format-todo.md`）
 
 ---
 
-## 零、世界观层：把"散落正文"建成作品（下一步主任务）
+## 零、世界观层：把"散落正文"建成作品（✅ 2026-12-02 完成）
+
+> 本节清单已于 2026-12-02 清理完毕：所有散落正文已建成作品（补 `metadata.yaml` + `README.md`，正文入 `chapters/`），
+> 过程文档归入 `.process/`；下述表格保留为迁移记录。
 
 规范（[`docs/spec/14-work-structure.md`](../docs/spec/14-work-structure.md) §2）要求：
 正文必须落在「作品目录」内，而**作品 = 含 `metadata.yaml` 的目录**，路径固定为
@@ -55,14 +58,13 @@
 其余版本移入 `.process/history/`。
 
 ### 2. 尚未落笔的作品（`chapters/` 为空）
-- `bs-a-s-6-deepseek-collection/01-gray-snow`（仅 README + metadata，无正文）
+- `bs-a-s-7-gray-snow`（原 `bs-a-s-6-deepseek-collection/01-gray-snow`，仅 README + metadata，无正文）
 - `bs-a-s-2-daily-hunt`、`bs-a-s-3-massacre-cleanup`（正文仅存于 `.process/history/` 草稿）
 
 **需要确认**：是保留为企划（metadata `status: planning` 即不再报错），还是把草稿提升为正文。
 
-### 3. 缺标题的章节（`check-format` 16 项）
-清单见 [`story-format-todo.md`](story-format-todo.md)（其中 12 项为确实无标题来源、
-4 项为搬迁后新入范围）。需要作者补 `# Chapter N {中文标题}`。
+### 3. 缺标题的章节（`check-format`）
+2026-12-02 已全部清零，清单见 [`story-format-todo.md`](story-format-todo.md) 作为历史记录。
 
 ---
 
@@ -72,9 +74,10 @@
 下列目录位于世界观层（没有 `metadata.yaml`，不构成作品），故未迁移：
 
 - `worlds/beastshield/original-archives/ai-discussion/{discussion,insights}/` —— 世界级 AI 讨论归档
-- `worlds/beastshield-paradise/.../chaptered-stories/{main/volume-1,side/*}/draft/` —— 世界级草稿
 - `worlds/empire-kik-soldiers/adaptation-works/short-stories/draft/`
-- `worlds/worldstrider-infinity/original-archives/chaptered-stories/yan-sui/{ai-discuss,chat,discussions,plans,notes}/`
+
+> 2026-12-02：beastshield-paradise 的世界级 `draft/` 与 worldstrider-infinity 的旧 `yan-sui` 过程目录
+> 已分别随作品建成迁入对应作品的 `.process/`。
 
 > 若将来希望世界观层也统一，建议新增一节规范定义 `worlds/<world>/` 的归档骨架，
 > 而不是把它们塞进某个作品的 `.process/`（会错置归属）。

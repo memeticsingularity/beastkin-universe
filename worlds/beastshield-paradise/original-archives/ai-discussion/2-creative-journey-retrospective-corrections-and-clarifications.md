@@ -1,7 +1,7 @@
 #
 
--[bsp-o-s-1-they-become-my-family-modded.md](../chinese/short-stories/bsp-o-s-1-they-become-my-family-modded.md)
--[bsp-o-s-2-they-become-my-family-gentle-reset.md](../chinese/short-stories/bsp-o-s-2-they-become-my-family-gentle-reset.md)
+-[bsp-o-s-1-they-become-my-family-modded.md](../chinese/short-stories/bsp-o-s-1-they-become-my-family-modded/chapters/bsp-o-s-1-they-become-my-family-modded.md)
+-[bsp-o-s-2-they-become-my-family-gentle-reset.md](../chinese/short-stories/bsp-o-s-2-they-become-my-family-gentle-reset/chapters/bsp-o-s-2-they-become-my-family-gentle-reset.md)
 
 其实好像虎兽人篇你的故事开头与之前单人的时候不太一样，对吧？好像单篇的时候不是自残，而是等着玩家来。其实我的意思也是他不是靠能力感应到这三个人的。他就是路上遇到了这三个人。如果没有前面那么重的筹码/过去，也很难写出那么治愈的未来。
 

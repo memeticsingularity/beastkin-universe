@@ -25,7 +25,7 @@ English original archives for Beastshield Paradise. English versions are transla
 
 | 编码 | 标题 | 状态 | 链接 |
 |------|------|------|------|
-| `bsp-o-cm-1` | Beastshield Paradise · Main Story | 连载中 | [目录](chaptered-stories/main/README.md) |
+| `bsp-o-cm-1` | Beastshield Paradise · Main Story | 连载中 | [目录](./chaptered-stories/main/bsp-o-cm-1-main-story-1/README.md) |
 
 #### 支线 / Side
 
@@ -36,17 +36,17 @@ English original archives for Beastshield Paradise. English versions are transla
 | `bsp-o-cs-3` | Back Alley Bargain: Leishan | 已完成 | [目录](chaptered-stories/side/bsp-o-cs-3-e-847-tiger/README.md) |
 | `bsp-o-cs-4` | Iron Hoof's Vow: Tieti | 已完成 | [目录](chaptered-stories/side/bsp-o-cs-4-e-619-bull/README.md) |
 | `bsp-o-cs-5` | Frozen Earth Beneath: Shandun | 已完成 | [目录](chaptered-stories/side/bsp-o-cs-5-e-302-bear/README.md) |
-| `bsp-o-cs-6` | Blade in Shadow and Morning Light: Fengya | 已完成 | [目录](chaptered-stories/side/bsp-o-cs-6-e-/README.md) |
+| `bsp-o-cs-6` | Blade in Shadow and Morning Light: Fengya | 已完成 | [目录](./chaptered-stories/side/bsp-o-cs-6-e-fengya/README.md) |
 | `bsp-o-cs-7` | Yan & Liang: Ghosts of the Recruit Base | 已完成 | [目录](chaptered-stories/side/bsp-o-cs-7-yanliang/README.md) |
-| `6-r-302` | R-302: Gray Wolf Sniper | 已完成 | [目录](chaptered-stories/side/6-r-302-wolve/README.md) |
-| `7-e-419` | E-419: The Cumbersome Treasure | 已完成 | [目录](chaptered-stories/side/7-e-419-bear/README.md) |
+| `6-r-302` | R-302: Gray Wolf Sniper | 已完成 | [目录](./chaptered-stories/side/bsp-o-cs-8-r-302-wolve/README.md) |
+| `7-e-419` | E-419: The Cumbersome Treasure | 已完成 | [目录](./chaptered-stories/side/bsp-o-cs-9-e-419-bear/README.md) |
 
 ### 短篇 / Short Stories
 
 | 编码 | 标题 | 状态 | 链接 |
 |------|------|------|------|
-| `bsp-o-s-1` | They Become My Family (Modded) | 已完成 | [阅读](short-stories/bsp-o-s-1-they-become-my-family-modded.md) |
-| `bsp-o-s-2` | They Become My Family (Gentle Reset) | 已完成 | [阅读](short-stories/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
+| `bsp-o-s-1` | They Become My Family (Modded) | 已完成 | [阅读](./short-stories/bsp-o-s-1-they-become-my-family-modded/chapters/bsp-o-s-1-they-become-my-family-modded.md) |
+| `bsp-o-s-2` | They Become My Family (Gentle Reset) | 已完成 | [阅读](./short-stories/bsp-o-s-2-they-become-my-family-gentle-reset/chapters/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
 
 ---
 
@@ -58,7 +58,7 @@ English original archives for Beastshield Paradise. English versions are transla
 
 | Code | Title | Status | Link |
 |------|-------|--------|------|
-| `bsp-o-cm-1` | Beastshield Paradise · Main Story | Ongoing | [Directory](chaptered-stories/main/README.md) |
+| `bsp-o-cm-1` | Beastshield Paradise · Main Story | Ongoing | [Directory](./chaptered-stories/main/bsp-o-cm-1-main-story-1/README.md) |
 
 #### Side
 
@@ -69,17 +69,17 @@ English original archives for Beastshield Paradise. English versions are transla
 | `bsp-o-cs-3` | Back Alley Bargain: Leishan | Completed | [Directory](chaptered-stories/side/bsp-o-cs-3-e-847-tiger/README.md) |
 | `bsp-o-cs-4` | Iron Hoof's Vow: Tieti | Completed | [Directory](chaptered-stories/side/bsp-o-cs-4-e-619-bull/README.md) |
 | `bsp-o-cs-5` | Frozen Earth Beneath: Shandun | Completed | [Directory](chaptered-stories/side/bsp-o-cs-5-e-302-bear/README.md) |
-| `bsp-o-cs-6` | Blade in Shadow and Morning Light: Fengya | Completed | [Directory](chaptered-stories/side/bsp-o-cs-6-e-/README.md) |
+| `bsp-o-cs-6` | Blade in Shadow and Morning Light: Fengya | Completed | [Directory](./chaptered-stories/side/bsp-o-cs-6-e-fengya/README.md) |
 | `bsp-o-cs-7` | Yan & Liang: Ghosts of the Recruit Base | Completed | [Directory](chaptered-stories/side/bsp-o-cs-7-yanliang/README.md) |
-| `6-r-302` | R-302: Gray Wolf Sniper | Completed | [Directory](chaptered-stories/side/6-r-302-wolve/README.md) |
-| `7-e-419` | E-419: The Cumbersome Treasure | Completed | [Directory](chaptered-stories/side/7-e-419-bear/README.md) |
+| `6-r-302` | R-302: Gray Wolf Sniper | Completed | [Directory](./chaptered-stories/side/bsp-o-cs-8-r-302-wolve/README.md) |
+| `7-e-419` | E-419: The Cumbersome Treasure | Completed | [Directory](./chaptered-stories/side/bsp-o-cs-9-e-419-bear/README.md) |
 
 ### Short Stories
 
 | Code | Title | Status | Link |
 |------|-------|--------|------|
-| `bsp-o-s-1` | They Become My Family (Modded) | Completed | [Read](short-stories/bsp-o-s-1-they-become-my-family-modded.md) |
-| `bsp-o-s-2` | They Become My Family (Gentle Reset) | Completed | [Read](short-stories/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
+| `bsp-o-s-1` | They Become My Family (Modded) | Completed | [Read](./short-stories/bsp-o-s-1-they-become-my-family-modded/chapters/bsp-o-s-1-they-become-my-family-modded.md) |
+| `bsp-o-s-2` | They Become My Family (Gentle Reset) | Completed | [Read](./short-stories/bsp-o-s-2-they-become-my-family-gentle-reset/chapters/bsp-o-s-2-they-become-my-family-gentle-reset.md) |
 
 ---
 
