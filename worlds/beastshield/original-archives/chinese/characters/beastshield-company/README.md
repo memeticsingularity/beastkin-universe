@@ -28,18 +28,18 @@
 |------|---------|-------|------|
 | [熊科 / Bear](bear/) | 89 | 🖼 2（1 同框） | 熊兽人（棕熊、白熊、黑熊、灰熊等）——兽盾主力兵种，分布最广 |
 | [牛科 / Bull](bull/) | 67 | 🖼 2 | 牛兽人（黄牛、水牛等）——储精量最大，生命力顽强 |
-| [虎科 / Tiger](tiger/) | 72 | 🖼 2 | 虎兽人（黄虎、白虎、蓝虎、黑虎等）——精锐战士，战斗技巧丰富 |
+| [虎科 / Tiger](tiger/) | 72 | 🖼 3 | 虎兽人（黄虎、白虎、蓝虎、黑虎等）——精锐战士，战斗技巧丰富 |
 | [犬科 / Dog](dog/) | 20 | 🖼 2 | 狗兽人（德牧、哈士奇等）——数量庞大，多任底层巡逻 |
-| [狼科 / Wolf](wolf/) | 15 | 🖼 1 | 狼兽人——敏捷见长，多担任巡逻 / 狙击 |
+| [狼科 / Wolf](wolf/) | 15 | 🖼 2 | 狼兽人——敏捷见长，多担任巡逻 / 狙击 |
 | [野猪 / Boar](boar/) | 20 | 🖼 1 | 野猪兽人——体格强壮，獠牙突出 |
 | [狮科 / Lion](lion/) | 9 | 🖼 1 | 狮兽人——力大无穷，身体素质最为出色 |
 | [豹科 / Leopard](leopard/) | 9 | 🖼 1 | 豹兽人——速度快、敏捷高，多任侦查 |
 | [犀牛 / Rhino](rhino/) | 14 | 🖼 1 | 犀牛兽人——皮糙肉厚，正面防御角色 |
 | [混合 / Mixed](mixed/) | 27 | — | 多兽种混合场景 / 集体档案 |
 | [特殊 / Special](special/) | 16 | — | 部长级、组长级、高层特殊角色 |
-| **合计** | **358** | 🖼 12 | 每个兽种/等级的 README 表格行数已与档案文件数逐一核对一致 |
+| **合计** | **358** | 🖼 14 | 每个兽种/等级的 README 表格行数已与档案文件数逐一核对一致 |
 
-> 🖼 = 该兽种已配委托稿张数（合计 **12 张 / 9 个兽种**）· 同框 = 该图中作为同框角色入镜 · — = 暂无委托稿。
+> 🖼 = 该兽种已配委托稿张数（合计 **14 张 / 9 个兽种**）· 同框 = 该图中作为同框角色入镜 · — = 暂无委托稿。
 > 逐张浏览见下方 [委托稿配图索引](#委托稿配图索引)。
 > **「已建档数」的口径（2026-09-17 起改用单一口径）**：该兽种目录下的 `.md` 档案**文件总数**（不含各级 `README.md`），由脚本与文件系统逐目录双向核对。
 > 其中标题以 **⭐** 开头的为**集体档案**（一份覆盖多名无个体描写差异的群演），已在各兽种 README 的「总览」表中逐行标出——**本表不再单独拆分 `N+M⭐`**，因为「⭐」在档案标题与索引行之间标记并不总是一致，拆分会持续产生对不上的数字。
@@ -109,7 +109,7 @@
 
 ## 委托稿配图索引
 
-> 12 张委托稿，覆盖 9 个兽种。每张图同时出现在**总索引（本页）**、**兽种 README**、**等级 README**、**角色档案**与**章节正文原位**五处。
+> 14 张委托稿，覆盖 9 个兽种。每张图同时出现在**总索引（本页）**、**兽种 README**、**等级 README**、**角色档案**与**章节正文原位**五处。
 > 图库总索引与命名规范见 [`original-archives/images/commission/README.md`](../../../images/commission/README.md)；
 > 档案内的写法规范见 [ARCHIVE-CONVENTIONS.md](ARCHIVE-CONVENTIONS.md) 第八节。
 
@@ -152,7 +152,7 @@
 
 > 魔影 Ch.2 走廊巡逻 · [委托稿说明](../../../images/commission/bs-o-cm-1-main-story-2/README.md)
 
-### 虎科 / Tiger — 2 张
+### 虎科 / Tiger — 3 张
 
 #### 墨犬 Ch.2 山间遭遇 · 棕虎搜捕队员（G级 · 寸止留手，未死亡）
 
@@ -169,6 +169,14 @@
 <a href="../../../images/commission/bs-o-cs-1-yan-liang/20260706-tiger.png"><img src="../../../images/commission/thumbs/bs-o-cs-1-yan-liang/20260706-tiger.jpg" width="200" alt="白制服虎枪械兵 · 被炎从背后制住"></a>
 
 > 炎魉 Ch.2 办公室清剿 · [委托稿说明](../../../images/commission/bs-o-cs-1-yan-liang/README.md)
+
+#### 炎魉 Ch.1 潜入基地 · 蓝毛虎守卫（档案记 G级军绿 / 画面为白制服配色）
+
+**档案**：[tiger-g-yan-liang-ch-1-002](tiger/g/tiger-g-yan-liang-ch-1-002.md)
+
+<a href="../../../images/commission/bs-o-cs-1-yan-liang/20261009-tiger.png"><img src="../../../images/commission/thumbs/bs-o-cs-1-yan-liang/20261009-tiger.jpg" width="200" alt="蓝毛虎守卫 · 被魉撸完最后一程"></a>
+
+> 炎魉 Ch.1 潜入基地 · [委托稿说明](../../../images/commission/bs-o-cs-1-yan-liang/README.md)
 
 ### 犬科 / Dog — 2 张
 
@@ -188,7 +196,7 @@
 
 > 炎魉 Ch.2 办公室清剿 · [委托稿说明](../../../images/commission/bs-o-cs-1-yan-liang/README.md)
 
-### 狼科 / Wolf — 1 张
+### 狼科 / Wolf — 2 张
 
 #### 白之都 Ch.4 念力防御 · 狼兽人（档案记 G级军绿 / 画面为 O级蓝配色）
 
@@ -197,6 +205,14 @@
 <a href="../../../images/commission/bs-o-cm-1-main-story-3/20260717-wolf.png"><img src="../../../images/commission/thumbs/bs-o-cm-1-main-story-3/20260717-wolf.jpg" width="200" alt="狼兽人 · 跪在熊兽人尸体旁自撸射精"></a>
 
 > 白之都 Ch.4 念力防御 · 🔗 同框：[熊兽人](bear/g/bear-g-vol-3-ch-04-001.md) · [委托稿说明](../../../images/commission/bs-o-cm-1-main-story-3/README.md)
+
+#### 兽游世界 Ch.11 特工局 · 蓝皮狼狙击手（R级）
+
+**档案**：[wolf-r-vol-1-ch-11-001](wolf/r/wolf-r-vol-1-ch-11-001.md)
+
+<a href="../../../images/commission/bs-o-cm-1-main-story-1/20261027-wolf.png"><img src="../../../images/commission/thumbs/bs-o-cm-1-main-story-1/20261027-wolf.jpg" width="200" alt="蓝皮狼狙击手 · 跪姿端枪瞄准"></a>
+
+> 兽游世界 Ch.11 特工局 · [委托稿说明](../../../images/commission/bs-o-cm-1-main-story-1/README.md)
 
 ### 野猪 / Boar — 1 张
 
@@ -255,6 +271,8 @@
 | 20260822-bull.png | [bull-g-vol-2-ch-02-001](bull/g/bull-g-vol-2-ch-02-001.md) | 魔影（二卷） | vol-2-ch-02 走廊巡逻 |
 | 20260901-rhino.png | [rhino-r-yan-liang-ch-3-001](rhino/r/rhino-r-yan-liang-ch-3-001.md) | 炎魉（支线） | 炎魉 ch-3 深层对峙 |
 | 20260916-bear.png | [bear-e-vol-1-ch-13-001](bear/e/bear-e-vol-1-ch-13-001.md) | 兽游世界（一卷） | vol-1-ch-13 解锁封印 |
+| 20261009-tiger.png | [tiger-g-yan-liang-ch-1-002](tiger/g/tiger-g-yan-liang-ch-1-002.md) | 炎魉（支线） | 炎魉 ch-1 潜入基地 |
+| 20261027-wolf.png | [wolf-r-vol-1-ch-11-001](wolf/r/wolf-r-vol-1-ch-11-001.md) | 兽游世界（一卷） | vol-1-ch-11 特工局 |
 
 🔗 = 该图中作为同框角色入镜，非画面主体。
 

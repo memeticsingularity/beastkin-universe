@@ -3,7 +3,7 @@
 > 本目录存放《兽盾》原作故事的**约稿作品（commission）**——即委托画师绘制、非作者自绘的插画。
 > 每张图按**所属作品**分目录存放，并已被引用到对应章节的正文原位与章末「插图索引」。
 
-> 🖼️ **想看全部委托稿？** → [**缩略图总览 / Gallery**](GALLERY.md) —— 12 张一屏看完（缩略图合计约 570 KB）。
+> 🖼️ **想看全部委托稿？** → [**缩略图总览 / Gallery**](GALLERY.md) —— 14 张一屏看完（缩略图合计约 649 KB）。
 
 ---
 
@@ -15,7 +15,7 @@
 | 正式归档 / 印刷 | `<作品编码>/<日期>-<兽种>.png` | 原始 PNG，5–9 MB/张 |
 
 缩略图是**派生文件**，只用于浏览；正文插图、章节「插图索引」、角色档案配图一律指向**原始 PNG**。
-按 4 列网格排版时，图片显示宽度压到 240px，但浏览器仍需下载完整文件——**12 张原图合计约 71 MB，缩略图合计 572 KB**，这正是缩略图存在的意义。
+按 4 列网格排版时，图片显示宽度压到 240px，但浏览器仍需下载完整文件——**14 张原图合计约 83 MB，缩略图合计 649 KB**，这正是缩略图存在的意义。
 
 新增委托稿后，把原图放进对应作品目录，再重新生成一次缩略图即可。
 
@@ -36,7 +36,7 @@
 
 **「委托稿」是来源属性，不是题材属性**，所以自成一套目录树；图同时会被对应章节引用，读者在故事里也能看到。
 
-> ⚠️ 本批 12 张均为**已加水印版本**（画师 `lanse × memetic` 水印）。若日后取得无水印原图，命名保持一致直接覆盖即可。
+> ⚠️ 本批 14 张均为**已加水印版本**（画师 `lanse × memetic` 水印）。若日后取得无水印原图，命名保持一致直接覆盖即可。
 
 ---
 
@@ -85,7 +85,7 @@ images/commission/
 
 ## 三、总索引 / Master Index
 
-12 张，2026-05-29 ~ 2026-09-16。
+14 张，2026-05-29 ~ 2026-10-27。
 
 | # | 文件 | 日期 | 作品 | 兽种 · 等级 | 落位章节 |
 |---|------|------|------|-------------|----------|
@@ -101,6 +101,8 @@ images/commission/
 | 10 | [bs-o-cm-1-main-story-2/20260822-bull.png](bs-o-cm-1-main-story-2/20260822-bull.png) | 08-22 | [魔影](../../chinese/chaptered-stories/main/bs-o-cm-1-main-story-2/README.md)（主线·二卷） | 牛兽人 · 画面为 R级白制服 | [Ch.2 走廊巡逻](../../chinese/chaptered-stories/main/bs-o-cm-1-main-story-2/chapters/ch-002-corridor-patrol.md) |
 | 11 | [bs-o-cs-1-yan-liang/20260901-rhino.png](bs-o-cs-1-yan-liang/20260901-rhino.png) | 09-01 | [炎魉](../../chinese/chaptered-stories/side/bs-o-cs-1-yan-liang/README.md)（支线） | 犀牛兽人 · R级白制服 | [Ch.3 深层对峙](../../chinese/chaptered-stories/side/bs-o-cs-1-yan-liang/chapters/ch-003-deep-confrontation.md) |
 | 12 | [bs-o-cm-1-main-story-1/20260916-bear.png](bs-o-cm-1-main-story-1/20260916-bear.png) | 09-16 | [兽游世界](../../chinese/chaptered-stories/main/bs-o-cm-1-main-story-1/README.md)（主线·一卷） | 熊兽人 · E级黑制服 | [Ch.13 解锁封印](../../chinese/chaptered-stories/main/bs-o-cm-1-main-story-1/chapters/ch-013-unlocking.md) |
+| 13 | [bs-o-cs-1-yan-liang/20261009-tiger.png](bs-o-cs-1-yan-liang/20261009-tiger.png) | 10-09 | [炎魉](../../chinese/chaptered-stories/side/bs-o-cs-1-yan-liang/README.md)（支线） | 蓝毛虎兽人 · 画面为白制服配色（原文 G级军绿） | [Ch.1 潜入](../../chinese/chaptered-stories/side/bs-o-cs-1-yan-liang/chapters/ch-001-infiltration.md) |
+| 14 | [bs-o-cm-1-main-story-1/20261027-wolf.png](bs-o-cm-1-main-story-1/20261027-wolf.png) | 10-27 | [兽游世界](../../chinese/chaptered-stories/main/bs-o-cm-1-main-story-1/README.md)（主线·一卷） | 蓝皮狼兽人 · R级白制服 | [Ch.11 特工局](../../chinese/chaptered-stories/main/bs-o-cm-1-main-story-1/chapters/ch-011-agent-bureau.md) |
 
 ---
 
@@ -108,10 +110,10 @@ images/commission/
 
 | 作品 | 编码 | 张数 | 目录 |
 |------|------|------|------|
-| 兽游世界（主线·一卷） | `bs-o-cm-1-main-story-1` | 2 | [README](bs-o-cm-1-main-story-1/README.md) |
+| 兽游世界（主线·一卷） | `bs-o-cm-1-main-story-1` | 3 | [README](bs-o-cm-1-main-story-1/README.md) |
 | 魔影（主线·二卷） | `bs-o-cm-1-main-story-2` | 2 | [README](bs-o-cm-1-main-story-2/README.md) |
 | 白之都（主线·三卷） | `bs-o-cm-1-main-story-3` | 3 | [README](bs-o-cm-1-main-story-3/README.md) |
-| 炎魉（支线） | `bs-o-cs-1-yan-liang` | 3 | [README](bs-o-cs-1-yan-liang/README.md) |
+| 炎魉（支线） | `bs-o-cs-1-yan-liang` | 4 | [README](bs-o-cs-1-yan-liang/README.md) |
 | 墨犬（支线） | `bs-o-cs-2-mo-quan` | 1 | [README](bs-o-cs-2-mo-quan/README.md) |
 | 黑石2（短篇） | `bs-o-s-3-blackstone-2` | 1 | [README](bs-o-s-3-blackstone-2/README.md) |
 
@@ -119,7 +121,8 @@ images/commission/
 
 ## 五、待办 / Open Items
 
-- ✅ **12 张全部已定位并插入章节。** 其中 `20260725-lion.png` 原文件名为「白之都 狮」，经作者确认实属**第二卷《魔影》**，已移至 `bs-o-cm-1-main-story-2/` 并落位 Ch.4 虎卫组之战。
+- ✅ **14 张全部已定位并插入章节。** 其中 `20260725-lion.png` 原文件名为「白之都 狮」，经作者确认实属**第二卷《魔影》**，已移至 `bs-o-cm-1-main-story-2/` 并落位 Ch.4 虎卫组之战。
+- ⚠️ `20261009-tiger.png`（蓝虎）**制服配色与原文有出入**：原文 Ch.1 那只蓝虎是 G 级**军绿**制服，画中却是白制服 R 级配色（文件名亦标注「白」）。已按「魉撸完最后一程」的动作锚定在 Ch.1，并在作品 README 与档案配图说明里写明；若作者本意是白制服蓝虎（Ch.3 楼梯尸堆群体），可平移锚点，图无需改名。
 - 本批均带画师水印；日后取得无水印版本按同名覆盖即可。
 - 后续新增委托稿请遵循第二节的命名与归档规范。
 
