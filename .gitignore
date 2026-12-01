@@ -57,3 +57,9 @@ CLAUDE.local.md
 # 忽略 AI 代理执行批量修改时产生的临时脚本与校验输出
 # Ignore scratch scripts and verification output produced by AI agents during bulk edits
 .dsh-tmp/
+
+# 12 worlds/beastshield/adaptation-works/images/
+# 兽盾改编侧「暂未归属作品」的图池：图片先落在世界层 images/ 下按批次存放，
+# 尚未确定所属作品，因此不纳入版本控制；定稿后移入对应作品目录再单独提交。
+# 原作归档侧的图（original-archives/images/）仍照常入库，不受本条影响。
+worlds/beastshield/adaptation-works/images/
